@@ -1,0 +1,48 @@
+Package: orion-belt
+Version: 1.7.0
+Architecture: ppc64el
+Maintainer: Orion Belt Maintainers <maintainers@orion-belt.dev>
+Installed-Size: 36850
+Recommends: openssh-client
+Filename: ./orion-belt_1.7.0_ppc64el.deb
+Size: 10748226
+MD5sum: 231e3c0e5ea332736fcfa4950fd5183b
+SHA1: be30c79a2998e24c589254fa9b0730a1957b851b
+SHA256: 651d0ff7113f4ad3ac0dc1c39c1f216744503861792185e8902e60911332809a
+Section: net
+Priority: optional
+Homepage: https://orion-belt.dev
+Description: Orion Belt PAM gateway server (SSH bastion + API).
+ Session recording, just-in-time access and audit for SSH.
+
+Package: orion-belt-agent
+Version: 1.7.0
+Architecture: ppc64el
+Maintainer: Orion Belt Maintainers <maintainers@orion-belt.dev>
+Installed-Size: 17454
+Filename: ./orion-belt-agent_1.7.0_ppc64el.deb
+Size: 5526998
+MD5sum: 24f9703a1004bd6ce6f1cf4f5285798b
+SHA1: efda06472d6855ab1497f508a076af7ce50b2213
+SHA256: 1a3b1a8e047a3d1a1b64307d29858de7054ca53ee51464e22d21458e319f4261
+Section: net
+Priority: optional
+Homepage: https://orion-belt.dev
+Description: Orion Belt reverse-SSH agent.
+ Connects this host to an Orion Belt gateway without opening inbound ports.
+
+Package: orion-belt-tools
+Version: 1.7.0
+Architecture: ppc64el
+Maintainer: Orion Belt Maintainers <maintainers@orion-belt.dev>
+Installed-Size: 26018
+Filename: ./orion-belt-tools_1.7.0_ppc64el.deb
+Size: 8572984
+MD5sum: f95ff5a50c12e160cc66d3bd806a3bc0
+SHA1: ef66dfbcf621325138decc290a60a1cd08f8b1c3
+SHA256: 87ca702f2a32b94b116d71572161ad871e914e46c25b17a551ee34b6e021d4cd
+Section: net
+Priority: optional
+Homepage: https://orion-belt.dev
+Description: Orion Belt clients: osh (SSH), ocp (file copy) and oadmin (administration).
+

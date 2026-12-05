@@ -1,0 +1,11 @@
+# Orion Belt images on GitHub Container Registry (multi-arch).
+#
+#   docker pull ghcr.io/orion-belt-dev/orion-belt-server:1.7.0
+#   docker pull ghcr.io/orion-belt-dev/orion-belt-agent:1.7.0
+#
+ghcr.io/orion-belt-dev/orion-belt-server:1.7.0
+ghcr.io/orion-belt-dev/orion-belt-server:v1.7.0
+ghcr.io/orion-belt-dev/orion-belt-server:latest
+ghcr.io/orion-belt-dev/orion-belt-agent:1.7.0
+ghcr.io/orion-belt-dev/orion-belt-agent:v1.7.0
+ghcr.io/orion-belt-dev/orion-belt-agent:latest
