@@ -1,0 +1,48 @@
+Package: orion-belt
+Version: 1.8.2
+Architecture: i386
+Maintainer: Orion Belt Maintainers <maintainers@orion-belt.dev>
+Installed-Size: 36190
+Recommends: openssh-client
+Filename: ./orion-belt_1.8.2_i386.deb
+Size: 11905146
+MD5sum: 71c1a4556272a7c1b536e962af5aac7f
+SHA1: 735ea8f7de86bbf3b66ddf7c6d8c9cbaab7d2fd7
+SHA256: 43ae52f41a2dad863900c388d14c3626598d964321c0105575e17f16a22b401b
+Section: net
+Priority: optional
+Homepage: https://orion-belt.dev
+Description: Orion Belt PAM gateway server (SSH bastion + API).
+ Session recording, just-in-time access and audit for SSH.
+
+Package: orion-belt-agent
+Version: 1.8.2
+Architecture: i386
+Maintainer: Orion Belt Maintainers <maintainers@orion-belt.dev>
+Installed-Size: 18362
+Filename: ./orion-belt-agent_1.8.2_i386.deb
+Size: 6741704
+MD5sum: 653acb6f8a4ea497a296a5d111d34568
+SHA1: 58239b3a5d25326fcffe4b77d43c7c9df202a0da
+SHA256: 7783b3fa32b87ee8fe389de32b018a6538f9317f3439203c3677c440414de820
+Section: net
+Priority: optional
+Homepage: https://orion-belt.dev
+Description: Orion Belt reverse-SSH agent.
+ Connects this host to an Orion Belt gateway without opening inbound ports.
+
+Package: orion-belt-tools
+Version: 1.8.2
+Architecture: i386
+Maintainer: Orion Belt Maintainers <maintainers@orion-belt.dev>
+Installed-Size: 25962
+Filename: ./orion-belt-tools_1.8.2_i386.deb
+Size: 9729482
+MD5sum: fda9ea0bd2e48d61e70cd54db3d982c6
+SHA1: 383b65bba7f8037643e7ee71f0720e838d7dfd04
+SHA256: 41f64b3a70675223558aee6ed98648b67b5c5568ce203045e94e63eafabe0126
+Section: net
+Priority: optional
+Homepage: https://orion-belt.dev
+Description: Orion Belt clients: osh (SSH), ocp (file copy) and oadmin (administration).
+

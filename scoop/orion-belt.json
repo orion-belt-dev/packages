@@ -1,0 +1,25 @@
+{
+  "version": "1.8.2",
+  "description": "Orion Belt clients: osh, ocp, oadmin",
+  "homepage": "https://orion-belt.dev",
+  "license": "AGPL-3.0-only",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/orion-belt-dev/orion-belt/releases/download/v1.8.2/orion-belt_tools_1.8.2_windows_amd64.zip",
+      "hash": "c5aad41b563bb9734f8ecd96381ba47766a683a030a0b6937eb9af9fd593dae4"
+    },
+    "arm64": {
+      "url": "https://github.com/orion-belt-dev/orion-belt/releases/download/v1.8.2/orion-belt_tools_1.8.2_windows_arm64.zip",
+      "hash": "9a614c0826f88c30ea6fc40276b39eee38100a852d829ee1db5df78f752963a9"
+    },
+    "32bit": {
+      "url": "https://github.com/orion-belt-dev/orion-belt/releases/download/v1.8.2/orion-belt_tools_1.8.2_windows_386.zip",
+      "hash": "ce7f8778b1e66f53c86bd5ebb03364b093ba6cad632f3454ec94792836f55cd1"
+    }
+  },
+  "bin": [
+    "osh.exe",
+    "ocp.exe",
+    "oadmin.exe"
+  ]
+}
